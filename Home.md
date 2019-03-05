@@ -41,12 +41,12 @@ $ `git merge development`
 
 $ `git add & commit & push origin feature_nom-feature`
 
-$ Open pull request
+$  Open pull request
 
-$ git fetch --all (pour obtenir les dernières branches en local)
+$ `git fetch --all` (pour obtenir les dernières branches en local)
 
-On teste la branche en local
+On teste la branche en local.
 
-Soit on approuve la PR, soit on request des changements
+Soit on approuve la PR, soit on request des changements.
 
 Le dev de la feature peut merger sa branche.
