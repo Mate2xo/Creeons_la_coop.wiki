@@ -41,7 +41,7 @@ $ `git merge development`
 
 $ `git add & commit & push origin feature_nom-feature`
 
-$  Open pull request
+$  `Open pull request`
 
 $ `git fetch --all` (pour obtenir les dernières branches en local)
 
