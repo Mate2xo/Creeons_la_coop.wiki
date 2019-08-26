@@ -1,1 +1,1 @@
-.
+N'hésitez pas à demander les informations que vous aimeriez retrouver ici. Merci
